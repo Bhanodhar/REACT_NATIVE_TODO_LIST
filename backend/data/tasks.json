@@ -1,0 +1,51 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Learn React Native",
+      "description": "Complete the assignment",
+      "status": "completed",
+      "createdAt": "2025-11-05T12:27:01.676Z",
+      "updatedAt": "2025-11-05T12:28:07.730Z"
+    },
+    {
+      "id": 2,
+      "title": "Do exercise",
+      "description": "Do exercise",
+      "status": "completed",
+      "createdAt": "2025-11-05T14:00:27.301Z",
+      "updatedAt": "2025-11-05T14:00:30.941Z"
+    },
+    {
+      "id": 3,
+      "title": "Hdhdhs",
+      "description": "Fhdhd",
+      "status": "pending",
+      "createdAt": "2025-11-05T14:01:16.867Z",
+      "updatedAt": "2025-11-05T14:03:20.358Z"
+    },
+    {
+      "id": 4,
+      "title": "Drink water",
+      "description": "3L/day",
+      "status": "completed",
+      "createdAt": "2025-11-05T14:04:33.113Z",
+      "updatedAt": "2025-11-05T14:14:43.679Z"
+    },
+    {
+      "id": 5,
+      "title": "Learn DSA",
+      "description": "2 problems/day",
+      "status": "pending",
+      "createdAt": "2025-11-05T14:11:52.610Z"
+    },
+    {
+      "id": 6,
+      "title": "Learn AI",
+      "description": "Learn AI",
+      "status": "pending",
+      "createdAt": "2025-11-05T14:14:35.196Z"
+    }
+  ],
+  "currentId": 7
+}
